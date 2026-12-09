@@ -1,4 +1,4 @@
-![Maintained](https://img.shields.io/badge/Maintained-not%20right%20now-yellow.svg) 
+![Maintained](https://img.shields.io/badge/Maintained-no-red.svg)  
 [![Current version](https://img.shields.io/badge/current%201.x%20version-1.31.1-brightgreen.svg)](http://dynamopackages.com/) 
 ![Node count](https://img.shields.io/badge/Node%20count-11-brightgreen.svg) 
 [![Open issues](https://img.shields.io/github/issues-raw/andydandy74/DynamoAutomation?label=Open%20issues&color=brightgreen)](https://github.com/andydandy74/DynamoAutomation/issues?q=is%3Aopen+is%3Aissue)
